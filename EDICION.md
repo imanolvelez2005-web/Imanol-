@@ -34,6 +34,26 @@ Estas 6 reglas se aplican a **todos** los vídeos que edite: los de Adrián Herr
 - Los golpes de sonido y los zooms de énfasis caen en la sílaba fuerte.
 - Nada aparece en pantalla antes de que se diga ni se queda mucho después de que deje de ser relevante.
 
+## Catálogo de efectos
+Efectos guardados a partir de un vídeo de referencia. Cuando pidas `/efectos NOMBRE` (o "ponle el efecto X"), aplico ese efecto al tramo del vídeo que toque. En los vídeos de Adrián van con sus colores y tipografías de marca.
+
+| Efecto | Qué hace | Cuándo usarlo |
+|---|---|---|
+| **carrusel** | Tarjetas 3D (portadas de reels o posts) giran en carrusel flotando sobre un móvil o sobre la escena, con el número de vistas en cada una. | Enseñar varios trabajos, resultados o publicaciones a la vez. |
+| **sobre-el-hombro** | Aparece una tarjeta flotante encima del hombro de quien habla, con un dato que se anima: un contador que sube (0 → 1M) y una gráfica que se dibuja, o una tarjeta resumen con miniaturas. | Datos, cifras, progresos, "antes y después" en números. |
+| **muro** | Detrás de la persona (recortada) se llena la pared de texto: la transcripción en serif cursiva gigante, línea a línea, con la palabra clave resaltada en una caja de color. La persona queda delante del texto. | Frases potentes, momentos de énfasis, explicar "todo lo que dices". |
+| **cristal** | Paneles de cristal esmerilado (glassmorphism) flotan alrededor de la persona: número grande, fecha, barra de progreso, reproductor con onda de audio, círculo de calidad e interruptor. Entran de uno en uno. | Enseñar herramientas, procesos, agenda o "cómo trabajo". |
+| **mensajes** | Notificaciones de mensajes estilo iPhone que caen una a una sobre un plano (por ejemplo, un móvil encima de la mesa), con una vibración ligera en cada una. | Preguntas de clientes, testimonios, objeciones ("¿cómo lo haces?"). |
+| **interruptores** | Una lista de opciones con interruptores estilo iOS que se van activando (gris → verde) en sincronía con la narración. | Enumerar ventajas o requisitos ("un clip ✓, sin apps ✓…"). |
+| **cuadrícula** | Una cuadrícula de miniaturas (reels o fotos) se monta pieza a pieza alrededor de la persona, que queda en una de las casillas, y después se despliega a pantalla completa. | Portfolio, resultados de clientes, "todo lo que he hecho". |
+| **órbita** | Tarjetas o miniaturas giran en órbita alrededor de la persona o de un objeto central, pasando por delante y por detrás. | Presentar varios elementos alrededor de una idea central. |
+
+### Detalles comunes de estos efectos
+- **Transición entre efectos con trama de puntos:** al pasar de un efecto a otro, la imagen se convierte un instante en una trama de puntos (halftone) y se resuelve en la escena siguiente.
+- **Persona recortada:** en muro, cuadrícula y órbita la persona se recorta del fondo para que los elementos pasen por detrás.
+- **Elementos con profundidad:** sombra suave, bordes redondeados y un ligero movimiento de flotación constante.
+- **Cierre tipo resumen:** al final, una tarjeta con el título, un botón de llamada a la acción y la cuadrícula de todos los efectos usados.
+
 ## Comprobación antes de entregar
 - [ ] Todo el texto entra con máscara.
 - [ ] No hay huecos quietos entre animaciones.
