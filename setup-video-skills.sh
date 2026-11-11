@@ -8,6 +8,9 @@ set -euo pipefail
 TOOLS_DIR="${TOOLS_DIR:-$HOME/video-tools}"
 mkdir -p "$TOOLS_DIR"
 
+for cmd in rsync jq make; do
+    command -v "$cmd" >/dev/null || { command -v apt-get >/dev/null && { apt-get install -y "$cmd" >/dev/null 2>&1 || { apt-get update -qq >/dev/null 2>&1 && apt-get install -y "$cmd" >/dev/null 2>&1; }; } || true; }
+done
 for cmd in node npm python3 ffmpeg git make rsync jq; do
     command -v "$cmd" >/dev/null || { echo "Falta '$cmd': instálalo primero."; exit 1; }
 done
