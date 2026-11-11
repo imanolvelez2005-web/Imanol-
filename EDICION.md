@@ -1,6 +1,6 @@
 # Estilo de edición de vídeo (obligatorio en todos los vídeos)
 
-Estas 6 reglas se aplican a **todos** los vídeos que edite: los de Adrián Herrera Coaching, los de IA y las animaciones de historias. En los vídeos de marca se combinan con `marca/MARCA.md`; si alguna choca con una regla de marca (zonas seguras, gancho en el segundo 0, cierre), manda la de la marca.
+Estas 7 reglas se aplican a **todos** los vídeos que edite: los de Adrián Herrera Coaching, los de IA y las animaciones de historias. En los vídeos de marca se combinan con `marca/MARCA.md`; si alguna choca con una regla de marca (zonas seguras, gancho en el segundo 0, cierre), manda la de la marca.
 
 ## 1. Revela el texto desde una máscara
 - El texto **nunca aparece de golpe ni con un fundido simple**: se revela desde una máscara.
@@ -34,6 +34,20 @@ Estas 6 reglas se aplican a **todos** los vídeos que edite: los de Adrián Herr
 - Los golpes de sonido y los zooms de énfasis caen en la sílaba fuerte.
 - Nada aparece en pantalla antes de que se diga ni se queda mucho después de que deje de ser relevante.
 
+## 7. Añade motion graphics en todos los vídeos
+- Todo vídeo lleva motion graphics, no solo subtítulos: **al menos un elemento gráfico animado cada 3–5 s**, sincronizado con lo que se dice (regla 6).
+- Qué añadir según lo que se diga:
+  - **Números y datos** → contador que sube, gráfica que se dibuja, barra de progreso (efecto *sobre-el-hombro*).
+  - **Listas y pasos** → tarjetas numeradas o interruptores que se activan (efecto *interruptores*).
+  - **Conceptos** → iconos animados, flechas, subrayados y círculos dibujados a mano sobre la imagen.
+  - **Comparaciones** → pantalla dividida antes/después, tarjetas ✓ / ✗.
+  - **Palabras clave** → tipografía cinética a pantalla completa o detrás de la persona (efecto *muro*).
+  - **Ubicación, horarios o contacto** → tarjetas flotantes con mapa, reloj o icono de WhatsApp.
+- Estilo: formas limpias, bordes redondeados, sombras suaves y una flotación ligera. Entradas con máscara (regla 1), encadenadas (regla 2), y salidas que se transforman en lo siguiente (regla 5).
+- Herramienta: HyperFrames. Antes de construir algo a mano, busca un bloque listo en el registro (`hyperframes-registry`: transiciones, títulos, tipografía cinética, gráficas, movimientos de cámara) y adáptalo.
+- En los vídeos de Adrián: colores y tipografías de `marca/MARCA.md`, y nada fuera de las zonas seguras de Instagram.
+- Sin saturar: como mucho 2 elementos gráficos a la vez, y la cara siempre visible salvo en pantallas completas breves (≤ 1,5 s).
+
 ## Catálogo de efectos
 Efectos guardados a partir de un vídeo de referencia. Cuando pidas `/efectos NOMBRE` (o "ponle el efecto X"), aplico ese efecto al tramo del vídeo que toque. En los vídeos de Adrián van con sus colores y tipografías de marca.
 
@@ -61,3 +75,4 @@ Efectos guardados a partir de un vídeo de referencia. Cuando pidas `/efectos NO
 - [ ] No hay silencios de más de 0,35 s.
 - [ ] Los cambios de escena se hacen transformando un objeto.
 - [ ] Las entradas coinciden con la palabra exacta de la narración.
+- [ ] Hay motion graphics cada 3–5 s, sin tapar la cara ni saturar.
