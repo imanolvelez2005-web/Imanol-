@@ -75,6 +75,7 @@ El SVG se regenera con `marca/herramientas/logo.py` (geometría y firma converti
 | Llamada a la acción | Cierre de cada vídeo | "CONSULTA GRATIS" |
 
 ## Reglas de edición de vídeo
+- **Estilo de movimiento:** aplica además las 6 reglas de `EDICION.md` (raíz del repo).
 - **Formato:** vertical 1080×1920, 30 fps. Duración ideal 20–45 s.
 - **Segundo 0:** cara + gancho ya en pantalla (nada de logos al inicio).
 - **Gancho (0–3 s):** caja dorada `#D4A93A`, texto negro Anton, máximo ~6 palabras.
