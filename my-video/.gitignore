@@ -5,3 +5,6 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Material pesado de clientes (no subir)
+public/angy/*.mov
