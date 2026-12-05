@@ -11,6 +11,7 @@ import {
 } from "remotion";
 import { loadFont } from "@remotion/fonts";
 import { SEGMENTS, WORDS } from "./data";
+import { PERFIL_FRAMES, PerfilMovil } from "./PerfilMovil";
 
 // Fuentes guardadas en public/fonts (el render no descarga de Google)
 const SERIF = "Playfair Display";
@@ -34,7 +35,7 @@ const NEGRO = "#0A0A0A";
 const ORO_DEGRADADO = `linear-gradient(135deg, #8C6A1F 0%, ${ORO_CLARO} 45%, ${ORO} 70%, #7A5A14 100%)`;
 
 export const FPS = 30;
-const VIDEO = staticFile("angy/unboxing.mov");
+const VIDEO = staticFile("angy/unboxing-limpio.mov");
 
 // ---------- Línea de tiempo ----------
 const segFrames = SEGMENTS.map((s) => Math.round((s.out - s.in) * FPS));
@@ -44,7 +45,7 @@ segFrames.reduce((acc, d, i) => {
   return acc + d;
 }, 0);
 export const TALK_FRAMES = segFrames.reduce((a, b) => a + b, 0);
-const BROLL_FRAMES = 90;
+const BROLL_FRAMES = PERFIL_FRAMES;
 const CTA_FRAMES = 120;
 export const TOTAL_FRAMES = TALK_FRAMES + BROLL_FRAMES + CTA_FRAMES;
 
@@ -147,9 +148,9 @@ export const AngyUnboxing: React.FC = () => {
         </Sequence>
       ))}
 
-      {/* Resultados (fotos de uñas) */}
-      <Sequence from={TALK_FRAMES} durationInFrames={BROLL_FRAMES} name="Resultados">
-        <Resultados />
+      {/* Móvil con su perfil y sus uñas */}
+      <Sequence from={TALK_FRAMES} durationInFrames={BROLL_FRAMES} name="Perfil en el móvil">
+        <PerfilMovil />
       </Sequence>
 
       {/* Cierre */}
@@ -408,58 +409,6 @@ const FraseCompleta: React.FC = () => {
       </div>
       <div style={{ fontFamily: SCRIPT, fontSize: 90, color: ORO_CLARO, marginTop: 10, opacity: marca }}>
         es un sueño
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-const Resultados: React.FC = () => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-  const clip = useCirculo(BROLL_FRAMES);
-  const fotos = [
-    { src: "angy/unas-frances-dorado.jpg", x: -170, rot: -8, delay: 0 },
-    { src: "angy/unas-verde-glitter.jpg", x: 170, rot: 8, delay: 8 },
-  ];
-  const titulo = spring({ frame: frame - 4, fps, config: { damping: 200 } });
-  return (
-    <AbsoluteFill style={{ backgroundColor: CREMA, clipPath: clip, alignItems: "center" }}>
-      <div
-        style={{
-          marginTop: 250,
-          fontFamily: SCRIPT,
-          fontSize: 110,
-          color: ORO,
-          opacity: titulo,
-          transform: `translateY(${(1 - titulo) * 30}px)`,
-        }}
-      >
-        el resultado
-      </div>
-      <div style={{ position: "absolute", top: 560, width: "100%", height: 900, perspective: 1600 }}>
-        {fotos.map((f, i) => {
-          const p = spring({ frame: frame - f.delay, fps, config: { damping: 14 } });
-          const flota = Math.sin((frame + i * 20) / 14) * 10;
-          return (
-            <Img
-              key={i}
-              src={staticFile(f.src)}
-              style={{
-                position: "absolute",
-                left: "50%",
-                top: 0,
-                width: 460,
-                height: 610,
-                objectFit: "cover",
-                borderRadius: 28,
-                border: `6px solid ${ORO_CLARO}`,
-                boxShadow: "0 30px 60px rgba(0,0,0,0.3)",
-                transform: `translateX(calc(-50% + ${f.x * p}px)) translateY(${(1 - p) * 500 + flota}px) rotateY(${(f.x > 0 ? -1 : 1) * 18 * p}deg) rotateZ(${f.rot * p}deg)`,
-                opacity: p,
-              }}
-            />
-          );
-        })}
       </div>
     </AbsoluteFill>
   );
