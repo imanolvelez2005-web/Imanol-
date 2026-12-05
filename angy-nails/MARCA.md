@@ -7,13 +7,23 @@ Proyecto aparte de Adrián Herrera Coaching: no mezclar marcas.
 - Instagram: **@angysbeuty.nails**
 - Llamada a la acción de cierre: **"AGENDA ABIERTA · PIDE TU CITA"**
 
-## Estilo de edición (referencia: TikTok hablado tipo @solazzox)
-- Gancho en grande en el segundo 0.
-- Cortes rápidos: quitar silencios y muletillas.
-- Subtítulos grandes palabra a palabra, con palabra clave resaltada.
-- Zoom de impacto en frases clave y al enseñar producto o resultado.
-- Vertical 1080×1920, respetando las zonas seguras de TikTok/Instagram.
-- Cierre: "AGENDA ABIERTA · PIDE TU CITA" + @angysbeuty.nails.
+## Estilo de edición (referencia: TikTok de @solazzox, 1:55, analizado fotograma a fotograma)
+Estructura: vídeo hablado a cámara intercalado con **pantallas completas de texto animado** cada 5-10 s.
+- **Gancho (0-3 s):** frase corta que entra letra a letra + palabra clave **gigante en color** ("aprendí", "brutales").
+- **Subtítulos:** pequeños-medianos, blancos, sans limpia, centrados a media altura, 2-4 palabras por golpe, sin cajas.
+- **Pantallas completas** (fondo liso negro o gris claro): frases sueltas escritas en kinetic typography ("No fue ni de un curso").
+- **Capítulos numerados:** "01", "02", "03" enormes en negro sobre gris claro + frase clave que se escribe al lado. Ideal para "3 cosas / 3 pasos".
+- **B-roll:** capturas o clips flotando en perspectiva 3D, en mosaico, con zoom de cámara.
+- **Transiciones:** zoom con viñeta circular y desenfoque entre plano hablado y pantalla completa.
+- **Palabras sueltas** que aparecen alrededor de la cara en momentos clave ("cuándo", "cómo").
+- **Cierre:** "SÍGUEME" gigante sobre el plano + tarjeta final con buscador y @usuario.
+
+Adaptación a Angy Nails:
+- Color de acento = **dorado** (en lugar del azul del referente); fondos de pantalla completa **blanco/crema** o negro con dorado.
+- Capítulos "01/02/03" en dorado sobre blanco.
+- B-roll: fotos de uñas terminadas flotando en 3D.
+- Cierre: "AGENDA ABIERTA · PIDE TU CITA" + logo + @angysbeuty.nails.
+- Vertical 1080×1920 y zonas seguras de TikTok/Instagram.
 
 ## Identidad visual
 - Logo: "Angy's Beauty" en caligrafía dorada con flor de loto.
